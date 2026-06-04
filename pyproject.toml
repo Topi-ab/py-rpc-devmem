@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devmem-rpc"
+version = "0.1.0"
+description = "SSH-streamed JSON-RPC client for remote devmem/UIO reads"
+requires-python = ">=3.8"
+readme = "README.md"
+license = "LGPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [
+  { name = "py-rpc demo" }
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Operating System :: POSIX :: Linux",
+  "Topic :: System :: Hardware",
+  "Topic :: System :: Systems Administration",
+]
+
+[project.scripts]
+devmem-rpc = "devmem_rpc.rpc:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
